@@ -1,0 +1,42 @@
+body {
+    background-color: lightgray;
+}
+
+.navigation {
+    background-color: black;
+    border-radius: 5px;
+    color: white;
+    text-align: center;
+}
+
+li {
+    list-style-type: none;
+    display: inline;
+}
+
+input[type="button"] {
+    width: 100px;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 4px;
+    margin-right: 25px;
+}
+
+.main-register-products {
+    width: 60%;
+    border: 5px solid black;
+    height: 50%;
+}
+
+.product-buttons {
+    width: 100px;
+    height: 100px;
+    box-shadow: 5px 5px darkgray;
+    margin: 15px 25px 15px auto;
+}
+
+.main-register-screen {
+    width: 100vw;
+    border: 5px solid black;
+    display: inline;
+}
